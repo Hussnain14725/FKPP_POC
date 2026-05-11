@@ -1,0 +1,7 @@
+/data/
+/fisher/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+Isles_PINNS_Modeling/
