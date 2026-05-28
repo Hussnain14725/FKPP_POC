@@ -5,3 +5,7 @@ __pycache__/
 .ipynb_checkpoints/
 .vscode/
 Isles_PINNS_Modeling/
+
+# Ignore generated results
+**/results/
+*.csv
